@@ -39,9 +39,9 @@ Three apps I built and shipped to Vercel — all live and clickable.
 
 | Project | What it is | Built with | Live |
 | :--- | :--- | :--- | :---: |
-| [NEXUS 2025](https://github.com/Jameel06/Web-Projects/tree/main/nexus-2025-event-hub) | College tech-fest site with a 3D particle hero, schedule and registration | HTML · CSS · Three.js | [Open ↗](https://new-website-xi-sepia.vercel.app) |
-| [Marketing Lingo](https://github.com/Jameel06/Web-Projects/tree/main/marketing-lingo-quiz) | KBC-style marketing quiz for 4–16 teams, with timers, sounds and scoring | React · Vite | [Open ↗](https://marketing-lingo-new-q.vercel.app) |
-| [Chess Master](https://github.com/Jameel06/Web-Projects/tree/main/chess-master) | Chess vs an AI or a friend — full rules, clocks, themes, offline PWA | React · chess.js · Tailwind | [Open ↗](https://chess-game-clean.vercel.app) |
+| [NEXUS 2025](https://github.com/Jameel06/Web-Projects/tree/main/nexus-2025-event-hub) | College tech-fest site with a 3D particle hero, schedule and registration | HTML · CSS · Three.js | [Open ↗](https://web-projects-nexus-2025-event-hub.vercel.app) |
+| [Marketing Lingo](https://github.com/Jameel06/Web-Projects/tree/main/marketing-lingo-quiz) | KBC-style marketing quiz for 4–16 teams, with timers, sounds and scoring | React · Vite | [Open ↗](https://marketinglingoquiz.vercel.app) |
+| [Chess Master](https://github.com/Jameel06/Web-Projects/tree/main/chess-master) | Chess vs an AI or a friend — full rules, clocks, themes, offline PWA | React · chess.js · Tailwind | [Open ↗](https://chessmastergame.vercel.app) |
 
 ### 🎓 [Internship Projects](https://github.com/Jameel06/Internships)
 
