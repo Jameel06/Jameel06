@@ -47,18 +47,18 @@ Three apps I built and shipped to Vercel — all live and clickable.
 
 Ten projects from two internships, organised by programme and task.
 
-| Project | Programme | Built with |
-| :--- | :--- | :--- |
-| [Stock Price Predictor](https://github.com/Jameel06/Internships/tree/main/kodbud/01-stock-price-predictor) | Kodbud | Python · scikit-learn |
-| [Financial Sentiment Analyzer](https://github.com/Jameel06/Internships/tree/main/kodbud/02-financial-sentiment-analyzer) | Kodbud | TF-IDF · Logistic Regression |
-| [Spam Message Classifier](https://github.com/Jameel06/Internships/tree/main/kodbud/03-spam-message-classifier) | Kodbud | TF-IDF · Naive Bayes |
-| [FinBot — AI Finance Chatbot](https://github.com/Jameel06/Internships/tree/main/kodbud/04-finbot-ai-chatbot) | Kodbud | Streamlit · Groq LLM |
-| [FinChat — Voice Assistant](https://github.com/Jameel06/Internships/tree/main/kodbud/05-finchat-voice-assistant) | Kodbud | Groq · gTTS |
-| [Finance Dashboard](https://github.com/Jameel06/Internships/tree/main/kodbud/06-finance-dashboard) | Kodbud | Streamlit · pandas |
-| [Business Performance Dashboard](https://github.com/Jameel06/Internships/tree/main/kodbud/07-business-performance-dashboard) | Kodbud | Streamlit · seaborn |
-| [Sales Performance Dashboard](https://github.com/Jameel06/Internships/tree/main/kodbud/08-sales-performance-dashboard) | Kodbud | Streamlit · pandas |
-| [Business Insights — Superstore](https://github.com/Jameel06/Internships/tree/main/maincrafts/task-01-business-insights) | Maincrafts | Excel · SQL · Power BI |
-| [Sales Performance — PostgreSQL → Power BI](https://github.com/Jameel06/Internships/tree/main/maincrafts/task-02-sales-performance) | Maincrafts | PostgreSQL · Power BI |
+| Project | Programme | Built with | Live |
+| :--- | :--- | :--- | :---: |
+| [Stock Price Predictor](https://github.com/Jameel06/Internships/tree/main/kodbud/01-stock-price-predictor) | Kodbud | React · TypeScript · Vercel Function | [Open ↗](https://stockpricepredictor.vercel.app) |
+| [Financial Sentiment Analyzer](https://github.com/Jameel06/Internships/tree/main/kodbud/02-financial-sentiment-analyzer) | Kodbud | React · TypeScript | [Open ↗](https://financialsentimentanalyzer.vercel.app) |
+| [Spam Message Classifier](https://github.com/Jameel06/Internships/tree/main/kodbud/03-spam-message-classifier) | Kodbud | React · Naive Bayes | [Open ↗](https://spammessageclassifier.vercel.app) |
+| [FinBot — AI Finance Chatbot](https://github.com/Jameel06/Internships/tree/main/kodbud/04-finbot-ai-chatbot) | Kodbud | React · Groq · Vercel Function | [Open ↗](https://finbotaichatbot.vercel.app) |
+| [FinChat — Voice Assistant](https://github.com/Jameel06/Internships/tree/main/kodbud/05-finchat-voice-assistant) | Kodbud | React · Web Speech API · Groq | [Open ↗](https://finchat-voice-assistant.vercel.app) |
+| [Finance Dashboard](https://github.com/Jameel06/Internships/tree/main/kodbud/06-finance-dashboard) | Kodbud | React · Recharts · CSV | [Open ↗](https://finance-dashboard-sable-six.vercel.app) |
+| [Business Performance Dashboard](https://github.com/Jameel06/Internships/tree/main/kodbud/07-business-performance-dashboard) | Kodbud | React · Recharts · CSV | [Open ↗](https://businessperformancedashboard-ten.vercel.app) |
+| [Sales Performance Dashboard](https://github.com/Jameel06/Internships/tree/main/kodbud/08-sales-performance-dashboard) | Kodbud | React · Recharts · CSV | [Open ↗](https://salesperformancedashboard.vercel.app) |
+| [Business Insights — Superstore](https://github.com/Jameel06/Internships/tree/main/maincrafts/task-01-business-insights) | Maincrafts | Excel · SQL · Power BI | — |
+| [Sales Performance — PostgreSQL → Power BI](https://github.com/Jameel06/Internships/tree/main/maincrafts/task-02-sales-performance) | Maincrafts | PostgreSQL · Power BI | — |
 
 ### 🎤 [Presentations](https://github.com/Jameel06/Presentations)
 
