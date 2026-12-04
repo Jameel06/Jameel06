@@ -2,118 +2,81 @@
 
 # Mohd Jameel
 
-**MBA (Finance) · Data Analytics · Web & AI**
+### Finance MBA | Applied AI & Analytics | Technology for Better Business Decisions
+
+**Bridging financial thinking, data, and practical technology to solve real business problems.**
 
 Hyderabad, India
 
 [![GitHub](https://img.shields.io/badge/GitHub-Jameel06-181717?style=for-the-badge&logo=github)](https://github.com/Jameel06)
-[![Web Projects](https://img.shields.io/badge/Web%20Projects-3%20live%20apps-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Jameel06/Web-Projects)
-[![Internships](https://img.shields.io/badge/Internship%20Work-10%20projects-0f766e?style=for-the-badge)](https://github.com/Jameel06/Internships)
-[![Presentations](https://img.shields.io/badge/Presentations-2%20decks-b45309?style=for-the-badge)](https://github.com/Jameel06/Presentations)
+[![Projects](https://img.shields.io/badge/Explore-Projects-0f766e?style=for-the-badge)](https://github.com/Jameel06?tab=repositories)
 
 </div>
 
 ---
 
-## 👋 About me
+## Profile
 
-I'm an MBA (Finance) student who likes turning raw data into decisions — and
-occasionally into things people can play. Over the last year I completed two
-internships, one in **data science & AI** and one in **data analytics & business
-intelligence**, building dashboards, machine-learning models and AI assistants. In
-parallel I've been building and deploying **web apps**: an event site, a quiz show
-and a chess game, all live on Vercel.
+I’m pursuing an **MBA in Finance at Aurora’s PG College, Hyderabad**, with a strong interest in applying technology to financial and business decision-making. My work brings together **financial analysis, data analytics, business intelligence, and applied AI**—from dashboards and predictive models to AI-powered finance tools and web applications.
 
-- 🔭 Currently: MBA (Finance) at Aurora's PG College, Hyderabad
-- 🧪 I build with **Python, Streamlit, SQL, Power BI, React and JavaScript**
-- 📊 Interested in **financial analytics, forecasting and applied AI**
-- 🌱 Learning: data modelling, DAX and better ML evaluation
+I enjoy taking a problem from the business question through data and analysis to a useful, clearly communicated solution. My experience includes projects from internships in **data science and AI** and **data analytics and business intelligence**.
+
+- **Focus:** Financial analytics, forecasting, business performance, and applied AI
+- **Analytics:** Python, SQL, Excel, Power BI, pandas, and scikit-learn
+- **Building:** Streamlit, React, JavaScript, and AI-assisted applications
+- **Currently developing:** Data modelling, DAX, and rigorous model evaluation
 
 ---
 
-## 🚀 Featured work
+## Selected work
 
-### 🌐 [Web Projects](https://github.com/Jameel06/Web-Projects)
+### Finance, analytics & AI
 
-Three apps I built and shipped to Vercel — all live and clickable.
+| Project | What it explores | Tools |
+| :--- | :--- | :--- |
+| [Financial Distress Prediction](https://github.com/Jameel06/Presentations/tree/main/financial-distress-prediction) | Comparative study of financial distress models, including Altman, Ohlson, Zmijewski, Springate, and Grover | Financial analysis · Predictive modelling |
+| [Finance Dashboard](https://github.com/Jameel06/Internships/tree/main/kodbud/06-finance-dashboard) | Interactive dashboard for exploring financial data | React · Recharts · CSV |
+| [Financial Sentiment Analyzer](https://github.com/Jameel06/Internships/tree/main/kodbud/02-financial-sentiment-analyzer) | Applies text analysis to financial sentiment | React · TypeScript |
+| [Stock Price Predictor](https://github.com/Jameel06/Internships/tree/main/kodbud/01-stock-price-predictor) | An exploratory stock-price prediction application | React · TypeScript |
+| [FinBot — AI Finance Chatbot](https://github.com/Jameel06/Internships/tree/main/kodbud/04-finbot-ai-chatbot) | Finance-focused conversational AI application | React · Groq · Vercel Functions |
+| [Business Insights — Superstore](https://github.com/Jameel06/Internships/tree/main/maincrafts/task-01-business-insights) | Business insights using a retail dataset | Excel · SQL · Power BI |
+| [Sales Performance — PostgreSQL to Power BI](https://github.com/Jameel06/Internships/tree/main/maincrafts/task-02-sales-performance) | Sales analysis and reporting workflow | PostgreSQL · Power BI |
 
-| Project | What it is | Built with | Live |
-| :--- | :--- | :--- | :---: |
-| [NEXUS 2025](https://github.com/Jameel06/Web-Projects/tree/main/nexus-2025-event-hub) | College tech-fest site with a 3D particle hero, schedule and registration | HTML · CSS · Three.js | [Open ↗](https://web-projects-nexus-2025-event-hub.vercel.app) |
-| [Marketing Lingo](https://github.com/Jameel06/Web-Projects/tree/main/marketing-lingo-quiz) | KBC-style marketing quiz for 4–16 teams, with timers, sounds and scoring | React · Vite | [Open ↗](https://marketinglingoquiz.vercel.app) |
-| [Chess Master](https://github.com/Jameel06/Web-Projects/tree/main/chess-master) | Chess vs an AI or a friend — full rules, clocks, themes, offline PWA | React · chess.js · Tailwind | [Open ↗](https://chessmastergame.vercel.app) |
+### Products & interactive applications
 
-### 🎓 [Internship Projects](https://github.com/Jameel06/Internships)
+See [Web Projects](https://github.com/Jameel06/Web-Projects) for deployed work, including **NEXUS 2025**, a team marketing quiz, and **Chess Master**, a chess app with AI and multiplayer modes.
 
-Ten projects from two internships, organised by programme and task.
+### More work
 
-| Project | Programme | Built with | Live |
-| :--- | :--- | :--- | :---: |
-| [Stock Price Predictor](https://github.com/Jameel06/Internships/tree/main/kodbud/01-stock-price-predictor) | Kodbud | React · TypeScript · Vercel Function | [Open ↗](https://stockpricepredictor.vercel.app) |
-| [Financial Sentiment Analyzer](https://github.com/Jameel06/Internships/tree/main/kodbud/02-financial-sentiment-analyzer) | Kodbud | React · TypeScript | [Open ↗](https://financialsentimentanalyzer.vercel.app) |
-| [Spam Message Classifier](https://github.com/Jameel06/Internships/tree/main/kodbud/03-spam-message-classifier) | Kodbud | React · Naive Bayes | [Open ↗](https://spammessageclassifier.vercel.app) |
-| [FinBot — AI Finance Chatbot](https://github.com/Jameel06/Internships/tree/main/kodbud/04-finbot-ai-chatbot) | Kodbud | React · Groq · Vercel Function | [Open ↗](https://finbotaichatbot.vercel.app) |
-| [FinChat — Voice Assistant](https://github.com/Jameel06/Internships/tree/main/kodbud/05-finchat-voice-assistant) | Kodbud | React · Web Speech API · Groq | [Open ↗](https://finchat-voice-assistant.vercel.app) |
-| [Finance Dashboard](https://github.com/Jameel06/Internships/tree/main/kodbud/06-finance-dashboard) | Kodbud | React · Recharts · CSV | [Open ↗](https://finance-dashboard-sable-six.vercel.app) |
-| [Business Performance Dashboard](https://github.com/Jameel06/Internships/tree/main/kodbud/07-business-performance-dashboard) | Kodbud | React · Recharts · CSV | [Open ↗](https://businessperformancedashboard-ten.vercel.app) |
-| [Sales Performance Dashboard](https://github.com/Jameel06/Internships/tree/main/kodbud/08-sales-performance-dashboard) | Kodbud | React · Recharts · CSV | [Open ↗](https://salesperformancedashboard.vercel.app) |
-| [Business Insights — Superstore](https://github.com/Jameel06/Internships/tree/main/maincrafts/task-01-business-insights) | Maincrafts | Excel · SQL · Power BI | — |
-| [Sales Performance — PostgreSQL → Power BI](https://github.com/Jameel06/Internships/tree/main/maincrafts/task-02-sales-performance) | Maincrafts | PostgreSQL · Power BI | — |
-
-### 🎤 [Presentations](https://github.com/Jameel06/Presentations)
-
-- [Management Principles](https://github.com/Jameel06/Presentations/tree/main/management-principles) — Fayol's 14 principles with real-world applications
-- [Financial Distress Prediction](https://github.com/Jameel06/Presentations/tree/main/financial-distress-prediction) — comparative study of Altman, Ohlson, Zmijewski, Springate and Grover models
+- [Internship Projects](https://github.com/Jameel06/Internships) — analytics, machine learning, dashboards, and AI applications
+- [Presentations](https://github.com/Jameel06/Presentations) — finance and management topics
 
 ---
 
-## 🧰 Toolbox
+## Capabilities & tools
 
-**Languages & data**
+**Finance and business:** Financial analysis · Financial distress modelling · Forecasting · Business performance analysis · Decision-focused reporting
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+**Data and AI:** Python · SQL · pandas · NumPy · scikit-learn · Streamlit · LLM integrations
 
-**Machine learning & AI**
+**Business intelligence:** Excel · Power BI · DAX · Data visualization
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-LLM-f55036?style=flat-square)
-
-**Analytics & reporting**
-
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-
-**Web**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+**Application development:** JavaScript · React · TypeScript · HTML · CSS · Vite · Tailwind · Vercel
 
 ---
 
-## 📈 What I've practised
+## How I approach problems
 
-- Cleaning messy real-world data: duplicates, missing values, wrong types
-- Writing SQL that answers business questions, not just retrieves rows
-- Building dashboards that lead with the decision, not the chart
-- Training and honestly evaluating small ML models
-- Shipping LLM features with speech input and spoken output
-- Building and deploying front-end apps — React, vanilla JS, Three.js — on Vercel
-- Writing game logic that actually works: chess rules, minimax AI, quiz state machines
-- Explaining findings in writing so a non-technical reader can act on them
+1. **Start with the decision:** clarify the business question and what a useful answer looks like.
+2. **Work with the evidence:** clean and analyze data, choose appropriate methods, and evaluate assumptions.
+3. **Make the result usable:** communicate the insight clearly and build tools that help people act on it.
+
+I’m especially interested in opportunities at the intersection of **finance, analytics, and AI**—where thoughtful technology can make complex decisions clearer and more effective.
 
 ---
 
 <div align="center">
 
-*Thanks for stopping by — feel free to explore the repositories above.*
+**Thanks for visiting. Explore my repositories or connect through GitHub.**
 
 </div>
