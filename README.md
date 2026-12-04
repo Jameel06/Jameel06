@@ -2,11 +2,12 @@
 
 # Mohd Jameel
 
-**MBA (Finance) · Data Analytics · Business Intelligence**
+**MBA (Finance) · Data Analytics · Web & AI**
 
 Hyderabad, India
 
 [![GitHub](https://img.shields.io/badge/GitHub-Jameel06-181717?style=for-the-badge&logo=github)](https://github.com/Jameel06)
+[![Web Projects](https://img.shields.io/badge/Web%20Projects-3%20live%20apps-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Jameel06/Web-Projects)
 [![Internships](https://img.shields.io/badge/Internship%20Work-10%20projects-0f766e?style=for-the-badge)](https://github.com/Jameel06/Internships)
 [![Presentations](https://img.shields.io/badge/Presentations-2%20decks-b45309?style=for-the-badge)](https://github.com/Jameel06/Presentations)
 
@@ -16,19 +17,31 @@ Hyderabad, India
 
 ## 👋 About me
 
-I'm an MBA (Finance) student who likes turning raw data into decisions. Over the
-last year I completed two internships — one in **data science & AI** and one in
-**data analytics & business intelligence** — building dashboards, machine-learning
-models and AI assistants, and writing up what the numbers actually mean.
+I'm an MBA (Finance) student who likes turning raw data into decisions — and
+occasionally into things people can play. Over the last year I completed two
+internships, one in **data science & AI** and one in **data analytics & business
+intelligence**, building dashboards, machine-learning models and AI assistants. In
+parallel I've been building and deploying **web apps**: an event site, a quiz show
+and a chess game, all live on Vercel.
 
 - 🔭 Currently: MBA (Finance) at Aurora's PG College, Hyderabad
-- 🧪 I build with **Python, Streamlit, SQL and Power BI**
+- 🧪 I build with **Python, Streamlit, SQL, Power BI, React and JavaScript**
 - 📊 Interested in **financial analytics, forecasting and applied AI**
 - 🌱 Learning: data modelling, DAX and better ML evaluation
 
 ---
 
 ## 🚀 Featured work
+
+### 🌐 [Web Projects](https://github.com/Jameel06/Web-Projects)
+
+Three apps I built and shipped to Vercel — all live and clickable.
+
+| Project | What it is | Built with | Live |
+| :--- | :--- | :--- | :---: |
+| [NEXUS 2025](https://github.com/Jameel06/Web-Projects/tree/main/nexus-2025-event-hub) | College tech-fest site with a 3D particle hero, schedule and registration | HTML · CSS · Three.js | [Open ↗](https://new-website-xi-sepia.vercel.app) |
+| [Marketing Lingo](https://github.com/Jameel06/Web-Projects/tree/main/marketing-lingo-quiz) | KBC-style marketing quiz for 4–16 teams, with timers, sounds and scoring | React · Vite | [Open ↗](https://marketing-lingo-new-q.vercel.app) |
+| [Chess Master](https://github.com/Jameel06/Web-Projects/tree/main/chess-master) | Chess vs an AI or a friend — full rules, clocks, themes, offline PWA | React · chess.js · Tailwind | [Open ↗](https://chess-game-clean.vercel.app) |
 
 ### 🎓 [Internship Projects](https://github.com/Jameel06/Internships)
 
@@ -74,6 +87,16 @@ Ten projects from two internships, organised by programme and task.
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
+**Web**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
 ---
 
 ## 📈 What I've practised
@@ -83,6 +106,8 @@ Ten projects from two internships, organised by programme and task.
 - Building dashboards that lead with the decision, not the chart
 - Training and honestly evaluating small ML models
 - Shipping LLM features with speech input and spoken output
+- Building and deploying front-end apps — React, vanilla JS, Three.js — on Vercel
+- Writing game logic that actually works: chess rules, minimax AI, quiz state machines
 - Explaining findings in writing so a non-technical reader can act on them
 
 ---
